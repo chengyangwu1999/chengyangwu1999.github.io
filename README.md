@@ -83,8 +83,7 @@ Thesis: [On a class of Frobenius Lie algebras (Chinese version)](File/Undergradu
 quantitative Schmidt’s conjecture_.
 
 ## Teaching Experience:
-
-Here is a collection of [Teaching Materials](File/LA_Notes_Chengyang_Wu.pdf) for courses below. Some videoes are available at [Youtube Channel](https://www.youtube.com/@chengyangwu1999). 
+- (2026 Fall) Abstract Linear Algebra, Sections 40 and 41.
 - (2025 Spring) Linear Algebra A (II).
 - (2024 Spring) Higher Algebra (II), Honors Class.
 - (2023 Fall) Higher Algebra (I), Honors Class.
